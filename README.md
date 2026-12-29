@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 Dhruv Mandal
+#  Dhruv Mandal
 ### AI & Machine Learning Systems Engineer
 
 <p align="center">
