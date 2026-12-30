@@ -40,7 +40,7 @@ export function Experience() {
                     2024 - Present
                   </p>
                   <h4 className="text-base sm:text-xl font-bold text-forest mt-1">
-                    B.Tech in AI &amp; Data Science
+                    B.E. in AI &amp; Data Science
                   </h4>
                   <p className="text-xs sm:text-sm text-gray-500 mt-0.5">
                     Ajeenkya DY Patil School of Engineering, Pune

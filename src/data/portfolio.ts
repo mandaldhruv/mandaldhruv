@@ -77,7 +77,7 @@ export const experienceData = {
   education: [
     {
       period: "2024 - Present",
-      degree: "B.Tech in AI & Data Science",
+      degree: "B.E. in AI & Data Science",
       institution: "Ajeenkya DY Patil School of Engineering, Pune",
       points: [
         "Core coursework: Deep Learning, Statistical ML, NLP, Data Engineering",

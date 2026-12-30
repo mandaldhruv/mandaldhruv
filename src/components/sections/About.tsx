@@ -122,7 +122,7 @@ export function About() {
               </div>
               <div>
                 <div className="text-xl sm:text-2xl lg:text-3xl font-bold text-gold leading-none">
-                  B.Tech
+                  B.E.
                 </div>
                 <div className="mt-1.5 text-[11px] sm:text-xs font-normal text-white/70 leading-tight">
                   AI &amp; Data Science
