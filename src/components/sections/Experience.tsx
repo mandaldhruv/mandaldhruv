@@ -3,7 +3,7 @@ export function Experience() {
     <section id="experience" className="w-full bg-white py-12 sm:py-20 lg:py-24 scroll-mt-20 sm:scroll-mt-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <header className="text-center">
-          <p className="text-xs sm:text-sm font-semibold tracking-wide text-gray-500">— Education &amp; Work</p>
+          <p className="text-xs sm:text-sm font-semibold tracking-wide text-gray-500">Education &amp; Work</p>
           <h2 className="mt-2 text-2xl sm:text-4xl font-bold text-forest md:text-5xl">
             My Academic and Professional Journey
           </h2>

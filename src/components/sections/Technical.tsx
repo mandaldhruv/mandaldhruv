@@ -20,7 +20,7 @@ export function Technical() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <header className="text-center">
           <p className="text-xs sm:text-sm font-semibold tracking-wide text-gray-500">
-            — Technical Ecosystem
+            Technical Ecosystem
           </p>
           <h2 className="mt-2 text-2xl sm:text-4xl font-bold text-forest">
             Exploring the Tools Behind My Work

@@ -46,9 +46,9 @@ export function About() {
               />
             </div>
 
-            {/* Image area — overflow visible */}
+            {/* Image area with visible overflow */}
             <div className="relative w-[260px] h-[260px] sm:w-[320px] sm:h-[320px] lg:w-[380px] lg:h-[380px] overflow-visible">
-              {/* Yellow circular blob — 75% size, anchored to bottom center */}
+              {/* Yellow circular blob at 75% size, anchored to bottom center */}
               <div
                 className="absolute z-0"
                 style={{
@@ -90,7 +90,7 @@ export function About() {
           <div className="text-white mt-4 sm:mt-0 max-w-2xl mx-auto lg:max-w-none w-full">
             {/* Small Label */}
             <p className="text-xs sm:text-sm font-semibold tracking-wider text-gold mb-2 sm:mb-3">
-              — About Me
+              About Me
             </p>
 
             {/* Main Heading */}
@@ -101,8 +101,8 @@ export function About() {
 
             {/* Paragraphs */}
             <p className="mt-4 sm:mt-6 text-xs sm:text-sm lg:text-[15px] leading-relaxed text-white/70 max-w-[520px]">
-              I focus on the 20% of ML work that drives 80% of business value
-              — clean training data, the right model for the problem, and deployment that
+              I focus on the 20% of ML work that drives 80% of business value. That means
+              clean training data, the right model for the problem, and deployment that
               actually works in production.
             </p>
             <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm lg:text-[15px] leading-relaxed text-white/70 max-w-[520px]">

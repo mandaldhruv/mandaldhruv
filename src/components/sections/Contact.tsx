@@ -85,14 +85,14 @@ export function Contact() {
           {/* Info */}
           <div className="max-w-2xl lg:max-w-none mx-auto lg:mx-0 w-full flex flex-col justify-between">
             <div>
-              <p className="text-xs sm:text-sm font-semibold tracking-wide text-forest">— Let's Connect</p>
+              <p className="text-xs sm:text-sm font-semibold tracking-wide text-forest">Let's Connect</p>
               <h2 className="mt-2 text-2xl sm:text-4xl md:text-5xl font-bold text-forest leading-tight">
                 Looking to expand your AI / ML team?
               </h2>
 
               <p className="text-xs sm:text-sm md:text-base text-gray-600 mt-3 sm:mt-4 mb-6 leading-relaxed">
                 I’m actively exploring AI/ML engineering roles and internships. If you have an open position,
-                want to talk about my projects, or discuss how I can contribute to your engineering team — my inbox is always open.
+                want to talk about my projects, or want to discuss how I can contribute to your engineering team, my inbox is always open.
               </p>
 
               {/* Status / Availability Card */}

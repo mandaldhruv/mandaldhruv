@@ -31,7 +31,7 @@ export const projectsData: Project[] = [
   {
     id: "medical-document-classifier",
     title: "Medical Document Classifier",
-    description: "Fine-tuned BioBERT on 12,000 clinical notes to classify documents into 14 ICD-10 categories. Achieved 91% macro F1 on held-out test set — 18 points above TF-IDF baseline.",
+    description: "Fine-tuned BioBERT on 12,000 clinical notes to classify documents into 14 ICD-10 categories. Achieved 91% macro F1 on the held-out test set, 18 points above the TF-IDF baseline.",
     image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
     tags: ["BioBERT", "PyTorch", "Scikit-learn"],
     category: ["ml", "nlp", "genai"],
@@ -100,9 +100,9 @@ export const experienceData = {
 
 export const siteConfig = {
   name: "Dhruv Mandal",
-  title: "Dhruv Mandal — AI & Machine Learning Systems Engineer",
+  title: "Dhruv Mandal | AI & Machine Learning Systems Engineer",
   tagline: "I build AI systems that turn messy data into decisions that ship.",
-  bio: "Specializing in NLP pipelines, LLM fine-tuning, and production-grade ML — for startups and teams who need it done right the first time.",
+  bio: "Specializing in NLP pipelines, LLM fine-tuning, and production-grade ML for startups and teams who need it done right the first time.",
   email: "mandaldhruv017@gmail.com",
   location: "Pune, Maharashtra, India",
   cvUrl: "/Dhruv_Mandal_CV.pdf",

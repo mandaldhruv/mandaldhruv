@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://dhruv-mandal.web.app"),
   title: "Dhruv Mandal – AI & Machine Learning Systems Engineer",
   description:
-    "Portfolio of Dhruv Mandal — AI & Machine Learning Systems Engineer specializing in NLP pipelines, LLM fine-tuning, RAG workflows, and production-grade ML architectures.",
+    "Portfolio of Dhruv Mandal, an AI & Machine Learning Systems Engineer specializing in NLP pipelines, LLM fine-tuning, RAG workflows, and production-grade ML architectures.",
   keywords: [
     "Dhruv Mandal",
     "AI Engineer",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: "Dhruv Mandal — AI & Machine Learning Systems Engineer",
+    title: "Dhruv Mandal | AI & Machine Learning Systems Engineer",
     description:
       "I build AI systems that turn messy data into decisions that ship. Specializing in NLP pipelines, LLM fine-tuning, and production-grade ML.",
     url: "https://dhruv-mandal.web.app/",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dhruv Mandal — AI & Machine Learning Systems Engineer",
+    title: "Dhruv Mandal | AI & Machine Learning Systems Engineer",
     description:
       "I build AI systems that turn messy data into decisions that ship. Specializing in NLP pipelines, LLM fine-tuning, and production-grade ML.",
     creator: "@mandaldhruv",

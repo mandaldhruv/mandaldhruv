@@ -3,7 +3,7 @@ export function Focus() {
     <section id="skills" className="w-full bg-[#F8F9FA] py-12 sm:py-20 lg:py-24 scroll-mt-20 sm:scroll-mt-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <header className="text-center">
-          <p className="text-xs sm:text-sm font-semibold tracking-wide text-gray-500">— What I Solve</p>
+          <p className="text-xs sm:text-sm font-semibold tracking-wide text-gray-500">What I Solve</p>
           <h2 className="mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold text-forest">
             Problems I’m Built For
           </h2>
@@ -30,9 +30,9 @@ export function Focus() {
             </div>
             <h3 className="text-lg sm:text-xl font-bold text-forest">Language Understanding at Scale</h3>
             <p className="mt-2.5 text-xs sm:text-sm leading-relaxed text-grayBody">
-              From document classification to entity extraction — I build NLP
-              systems that process thousands of records per minute, trained on your
-              domain-specific data.
+              I build NLP systems for tasks ranging from document classification to
+              entity extraction. Trained on your domain-specific data, they process
+              thousands of records per minute.
             </p>
             <a
               href="#projects"
@@ -64,7 +64,8 @@ export function Focus() {
             <h3 className="text-lg sm:text-xl font-bold text-forest">Production LLM Applications</h3>
             <p className="mt-2.5 text-xs sm:text-sm leading-relaxed text-grayBody">
               RAG pipelines, fine-tuned models, and agentic workflows that go
-              beyond demos — architected for reliability, cost-efficiency, and real users.
+              beyond demos. They’re designed for real users, with reliability and cost
+              efficiency in mind.
             </p>
             <a
               href="#projects"
@@ -90,8 +91,8 @@ export function Focus() {
             </div>
             <h3 className="text-lg sm:text-xl font-bold text-forest">End-to-End ML Pipelines</h3>
             <p className="mt-2.5 text-xs sm:text-sm leading-relaxed text-grayBody">
-              Data ingestion to model deployment. I design pipelines on
-              Airflow/Prefect that keep models fresh and instrumented — no black boxes.
+              From data ingestion to model deployment, I design pipelines on
+              Airflow/Prefect that keep models fresh and make their behavior observable.
             </p>
             <a
               href="#projects"

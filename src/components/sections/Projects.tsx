@@ -27,7 +27,7 @@ export function Projects() {
         {/* Header Row */}
         <div className="flex flex-col gap-4 sm:gap-6 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="text-xs sm:text-sm font-semibold tracking-wide text-gold">— My Portfolio</p>
+            <p className="text-xs sm:text-sm font-semibold tracking-wide text-gold">My Portfolio</p>
             <h2 className="mt-2 text-2xl sm:text-3xl md:text-5xl font-bold text-forest">
               My Latest Projects
             </h2>

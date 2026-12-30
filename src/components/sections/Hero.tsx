@@ -33,7 +33,7 @@ export function Hero() {
 
               {/* Subtext */}
               <p className="text-xs sm:text-sm md:text-[15px] lg:text-base leading-relaxed text-grayBody max-w-xl md:mx-auto lg:mx-0">
-                Specializing in NLP pipelines, LLM fine-tuning, and production-grade ML —
+                Specializing in NLP pipelines, LLM fine-tuning, and production-grade ML
                 for startups and teams who need it done right the first time.
               </p>
             </div>
