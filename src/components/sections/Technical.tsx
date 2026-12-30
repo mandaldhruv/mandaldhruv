@@ -1,6 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
+
+const stackLogoClassName = "w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 mb-2 sm:mb-3 lg:mb-4";
 
 export function Technical() {
   return (
@@ -56,70 +59,28 @@ export function Technical() {
         <div className="mt-8 sm:mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 lg:gap-6 items-stretch">
           {/* Card 1 */}
           <div className="group bg-white rounded-2xl md:rounded-3xl lg:rounded-[2.5rem] shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 flex flex-col items-center justify-center p-4 md:p-5 lg:p-8 border border-gray-100/60">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 text-[#1E392A] mb-2 sm:mb-3 lg:mb-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 4h6a2 2 0 0 1 2 2v2H7V6a2 2 0 0 1 2-2Z" />
-              <path strokeLinecap="round" strokeLinejoin="round" d="M7 10h10v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V10Z" />
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 14h.01M15 14h.01" />
-            </svg>
+            <Image src="/tech/python.svg" alt="" width={48} height={48} className={stackLogoClassName} />
             <div className="text-sm sm:text-base lg:text-lg font-bold text-forest">Python</div>
             <div className="mt-0.5 sm:mt-1 text-[10px] sm:text-[11px] text-gray-400 text-center">Core ML &amp; scripting</div>
           </div>
 
           {/* Card 2 */}
           <div className="group bg-white rounded-2xl md:rounded-3xl lg:rounded-[2.5rem] shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 flex flex-col items-center justify-center p-4 md:p-5 lg:p-8 border border-gray-100/60">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 text-[#1E392A] mb-2 sm:mb-3 lg:mb-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M7 7h10v10H7V7Z" />
-              <path strokeLinecap="round" strokeLinejoin="round" d="M4 12h3M17 12h3M12 4v3M12 17v3" />
-            </svg>
+            <Image src="/tech/tensorflow.svg" alt="" width={48} height={48} className={stackLogoClassName} />
             <div className="text-sm sm:text-base lg:text-lg font-bold text-forest">TensorFlow</div>
             <div className="mt-0.5 sm:mt-1 text-[10px] sm:text-[11px] text-gray-400 text-center">Neural network training</div>
           </div>
 
           {/* Card 3 */}
           <div className="group bg-white rounded-2xl md:rounded-3xl lg:rounded-[2.5rem] shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 flex flex-col items-center justify-center p-4 md:p-5 lg:p-8 border border-gray-100/60">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 text-[#1E392A] mb-2 sm:mb-3 lg:mb-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M7 7l10 10" />
-              <path strokeLinecap="round" strokeLinejoin="round" d="M17 7L7 17" />
-              <path strokeLinecap="round" strokeLinejoin="round" d="M4 12h16" />
-            </svg>
+            <Image src="/tech/scikitlearn.svg" alt="" width={48} height={48} className={stackLogoClassName} />
             <div className="text-sm sm:text-base lg:text-lg font-bold text-forest">Scikit-learn</div>
             <div className="mt-0.5 sm:mt-1 text-[10px] sm:text-[11px] text-gray-400 text-center">Classical ML &amp; pipelines</div>
           </div>
 
           {/* Card 4 */}
           <div className="group bg-white rounded-2xl md:rounded-3xl lg:rounded-[2.5rem] shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 flex flex-col items-center justify-center p-4 md:p-5 lg:p-8 border border-gray-100/60">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 text-[#1E392A] mb-2 sm:mb-3 lg:mb-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M12 2l9 5v10l-9 5-9-5V7l9-5Z" />
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4" />
-            </svg>
+            <Image src="/tech/pytorch.svg" alt="" width={48} height={48} className={stackLogoClassName} />
             <div className="text-sm sm:text-base lg:text-lg font-bold text-forest">PyTorch</div>
             <div className="mt-0.5 sm:mt-1 text-[10px] sm:text-[11px] text-gray-400 text-center">Deep learning &amp; NLP</div>
           </div>
@@ -144,17 +105,7 @@ export function Technical() {
 
           {/* Card 6 */}
           <div className="group bg-white rounded-2xl md:rounded-3xl lg:rounded-[2.5rem] shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 flex flex-col items-center justify-center p-4 md:p-5 lg:p-8 border border-gray-100/60">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 text-[#1E392A] mb-2 sm:mb-3 lg:mb-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M10 4l-8 5 8 5 8-5-8-5Z" />
-              <path strokeLinecap="round" strokeLinejoin="round" d="M2 9v7l8 5 8-5V9" />
-            </svg>
+            <Image src="/tech/docker.svg" alt="" width={48} height={48} className={stackLogoClassName} />
             <div className="text-sm sm:text-base lg:text-lg font-bold text-forest">Docker</div>
             <div className="mt-0.5 sm:mt-1 text-[10px] sm:text-[11px] text-gray-400 text-center">Model containerization</div>
           </div>
