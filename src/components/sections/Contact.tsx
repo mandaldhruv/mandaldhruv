@@ -249,7 +249,7 @@ export function Contact() {
           </div>
 
           {/* Form */}
-          <div className="bg-white rounded-2xl sm:rounded-3xl shadow-lg p-5 sm:p-7 lg:p-8 border border-gray-100 max-w-2xl lg:max-w-none mx-auto lg:mx-0 w-full">
+          <div className="bg-white rounded-2xl sm:rounded-3xl shadow-lg p-5 sm:p-7 lg:p-8 border border-gray-100 max-w-2xl lg:max-w-none mx-auto lg:mx-0 w-full lg:self-start">
             <h3 className="text-lg sm:text-xl font-bold text-forest mb-1">Get in Touch</h3>
             <p className="text-xs sm:text-sm text-gray-500 mb-5 sm:mb-6">
               Recruiting or hiring? Fill this out and I'll respond within 24 hours.
