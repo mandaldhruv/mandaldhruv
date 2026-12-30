@@ -109,6 +109,6 @@ export const siteConfig = {
   socials: {
     github: "https://github.com/mandaldhruv",
     linkedin: "https://www.linkedin.com/in/mandaldhruv/",
-    twitter: "https://x.com/mandaldhruv",
+    twitter: "https://x.com/mandaldhruv17",
   },
 };
