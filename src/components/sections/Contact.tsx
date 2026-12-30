@@ -20,17 +20,21 @@ export function Contact() {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setLoading(true);
     setStatus(null);
 
     const formElement = e.currentTarget;
     const formData = new FormData(formElement);
     const name = (formData.get("name") as string)?.trim() || "";
     const email = (formData.get("email") as string)?.trim() || "";
-    const company = (formData.get("company") as string)?.trim() || "Independent / Direct";
-    const opportunity = (formData.get("opportunity") as string)?.trim() || "Full-time Role";
     const message = (formData.get("message") as string)?.trim() || "";
 
+    if (!name || !email || !message) {
+      setStatus({ type: "error", message: "Please enter your name, work email, and message." });
+      return;
+    }
+
+    const subject = `[Portfolio Inquiry] ${name}`;
+    setLoading(true);
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
@@ -39,10 +43,8 @@ export function Contact() {
           access_key: "YOUR_ACCESS_KEY_HERE",
           name,
           email,
-          company,
-          opportunity,
           message,
-          subject: `[Opportunity Inquiry] ${opportunity} (${company}) - ${name}`,
+          subject,
           from_name: "Dhruv Portfolio Recruiter Desk",
         }),
       });
@@ -56,21 +58,20 @@ export function Contact() {
         });
         formElement.reset();
       } else {
-        triggerMailto(name, email, company, opportunity, message);
+        triggerMailto(name, email, subject, message);
       }
     } catch {
-      triggerMailto(name, email, company, opportunity, message);
+      triggerMailto(name, email, subject, message);
     } finally {
       setLoading(false);
     }
   };
 
-  const triggerMailto = (name: string, email: string, company: string, opportunity: string, message: string) => {
-    const subject = encodeURIComponent(`[Opportunity Inquiry] ${opportunity} (${company}) - ${name}`);
+  const triggerMailto = (name: string, email: string, subject: string, message: string) => {
     const body = encodeURIComponent(
-      `Hi Dhruv,\n\nName: ${name}\nCompany / Team: ${company}\nOpportunity Type: ${opportunity}\nEmail: ${email}\n\nMessage / Job Details:\n${message}\n`
+      `Hi Dhruv,\n\nName: ${name}\nEmail: ${email}\n\nMessage / Job Details:\n${message}\n`
     );
-    window.location.href = `mailto:${siteConfig.email}?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${siteConfig.email}?subject=${encodeURIComponent(subject)}&body=${body}`;
     setStatus({
       type: "success",
       message: `✓ Email client opened! If it didn't open automatically, feel free to email me directly at ${siteConfig.email}`,
@@ -258,7 +259,7 @@ export function Contact() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
                 <div>
                   <label className="text-xs sm:text-sm font-medium text-forest" htmlFor="name">
-                    Your Name <span className="text-red-500">*</span>
+                    Your Name
                   </label>
                   <input
                     id="name"
@@ -272,7 +273,7 @@ export function Contact() {
 
                 <div>
                   <label className="text-xs sm:text-sm font-medium text-forest" htmlFor="email">
-                    Work Email <span className="text-red-500">*</span>
+                    Work Email
                   </label>
                   <input
                     id="email"
@@ -284,39 +285,9 @@ export function Contact() {
                   />
                 </div>
 
-                <div>
-                  <label className="text-xs sm:text-sm font-medium text-forest" htmlFor="company">
-                    Company / Organization
-                  </label>
-                  <input
-                    id="company"
-                    name="company"
-                    type="text"
-                    placeholder="e.g. Acme AI, Startup, Team"
-                    className="mt-1.5 w-full bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-xs sm:text-sm focus:outline-none focus:border-[#FFB800] focus:ring-1 focus:ring-[#FFB800] transition-colors"
-                  />
-                </div>
-
-                <div>
-                  <label className="text-xs sm:text-sm font-medium text-forest" htmlFor="opportunity">
-                    Opportunity Type
-                  </label>
-                  <select
-                    id="opportunity"
-                    name="opportunity"
-                    className="mt-1.5 w-full bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-xs sm:text-sm focus:outline-none focus:border-[#FFB800] focus:ring-1 focus:ring-[#FFB800] transition-colors"
-                  >
-                    <option value="Full-time Role">Full-time Role</option>
-                    <option value="Internship Opportunity">Internship Opportunity</option>
-                    <option value="Contract / Contract-to-Hire">Contract / Contract-to-Hire</option>
-                    <option value="Technical Chat / Networking">Technical Chat / Networking</option>
-                    <option value="Other Inquiry">Other Inquiry</option>
-                  </select>
-                </div>
-
                 <div className="md:col-span-2">
                   <label className="text-xs sm:text-sm font-medium text-forest" htmlFor="message">
-                    Role Details / Message <span className="text-red-500">*</span>
+                    Role Details / Message
                   </label>
                   <textarea
                     id="message"
